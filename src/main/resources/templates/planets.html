@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <title>Planets</title>
+    </head>
+    <body>
+        <!-- <div>
+            <h1>Chosen planet: <span th:text="${planet}"></span></h1>
+        </div> -->
+        <div>
+            <table>
+                <tr>
+                    <th>Planet</th>
+                    <th>Mass (Earth Mass)</th>
+                    <th>Radius (Earth Radius)</th>
+                    <th>Orbital Period (days)</th>
+                    <th>Semi Major Axis</th>
+                    <th>Temperature (K)</th>
+                    <th>Distance (Light years)</th>
+                    <th>Host Star Mass (Solar Mass)</th>
+                    <th>Host Star Temperature (K)</th>
+                </tr>
+                <tr th:each="planet:${planets}">
+                    <td th:text="${planet.name}"></td>
+                    <td th:text="${planet.mass}"></td>
+                    <td th:text="${planet.radius}"></td>
+                    <td th:text="${planet.period}"></td>
+                    <td th:text="${planet.semi_major_axis}"></td>
+                    <td th:text="${planet.temperature}"></td>
+                    <td th:text="${planet.distance_light_year}"></td>
+                    <td th:text="${planet.host_star_mass}"></td>
+                    <td th:text="${planet.host_star_temperature}"></td>
+                </tr>
+            </table>
+        </div>
+    </body>
+</html>

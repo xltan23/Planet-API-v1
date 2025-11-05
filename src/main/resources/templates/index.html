@@ -1,0 +1,30 @@
+<html>
+    <head>
+        <title>Planet Specification</title>
+    </head>
+
+    <body>
+        <div>
+            <h1>Enter Planet Name</h1>
+            <form action="/planets" method="GET">
+                <label for="planet">Planet Name:</label>
+                <input type="text" id="planet" name="planet" required>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+        <div>
+            <h1>Specification</h1>
+            <form action="/planets/specification" method="POST">
+                <label for="">Min mass (in Earth's mass):</label>
+                <input type="number" name="min_mass" step="0.1">
+                <label for="">Max mass (in Earth's mass):</label>
+                <input type="number" name="max_mass" step="0.1">
+                <label for="">Min distance (in Light years):</label>
+                <input type="number" name="min_distance_light_year" step="0.1">
+                <label for="">Max distance (in Light years):</label>
+                <input type="number" name="max_distance_light_year" step="0.1">
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </body>
+</html>
